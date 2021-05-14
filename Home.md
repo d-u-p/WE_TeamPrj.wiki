@@ -5,7 +5,7 @@ Welcome to the WE_TeamPrj wiki!
 
 [myLink](www.baidu.com)
 
-![testPicture](C:\Users\Lenovo\Pictures\d12c80b1e5faa00198daad0336efa49da52bc97a.jpg@518w.jpg)
+![testPicture](https://tse1.mm.bing.net/th?id=OIP.u5nAkGPSRyEoqxhFN2KUZQHaHa&pid=Api&rs=1&c=1&qlt=95&w=100&h=100)
 
 balabal**balbala**_balbaa_  
 

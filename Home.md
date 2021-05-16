@@ -1,26 +1,9 @@
-Welcome to the WE_TeamPrj wiki!
-# title   
-## title
-### title
+# hello
 
-[myLink](https://blog.csdn.net/kids_calamus/article/details/82719932)
+## hellodf
 
-![testPicture](https://tse1.mm.bing.net/th?id=OIP.u5nAkGPSRyEoqxhFN2KUZQHaHa&pid=Api&rs=1&c=1&qlt=95&w=100&h=100)
+### fff
 
-balabal**balbala**_balbaa_  
+![localpicture](C:\Users\Lenovo\Pictures\bcd56b171f3cc7cab0f5c9ffc8d52e7a51521e80.jpg@518w.webp)
 
-`hello world
-    printf("");`
-
-1. ab
-2. afd
-
-* dsf
-*sfsf
-* fs
-
-> sdfa
-
-
-***
-sdfa
+**hello**

@@ -1,14 +1,14 @@
-需求用例图：
- ![](https://img-blog.csdnimg.cn/20210517201552943.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
-状态图：
-![](https://img-blog.csdnimg.cn/20210517201552940.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70) 
-超文本建模：
- ![](https://img-blog.csdnimg.cn/20210517201552921.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
-内容建模（静态）：
- ![](https://img-blog.csdnimg.cn/2021051720155355.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
-内容建模（动态）：
- ![](https://img-blog.csdnimg.cn/2021051720155352.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
-适应性建模（静态）：
- ![](https://img-blog.csdnimg.cn/20210517201552837.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
-适应性建模（动态）：
- ![](https://img-blog.csdnimg.cn/20210517201552852.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
+* 需求用例图：
+*  ![](https://img-blog.csdnimg.cn/20210517201552943.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
+* 状态图：
+* ![](https://img-blog.csdnimg.cn/20210517201552940.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70) 
+* 超文本建模：
+*  ![](https://img-blog.csdnimg.cn/20210517201552921.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
+* 内容建模（静态）：
+*  ![](https://img-blog.csdnimg.cn/2021051720155355.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
+* 内容建模（动态）：
+*  ![](https://img-blog.csdnimg.cn/2021051720155352.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
+* 适应性建模（静态）：
+*  ![](https://img-blog.csdnimg.cn/20210517201552837.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
+* 适应性建模（动态）：
+*  ![](https://img-blog.csdnimg.cn/20210517201552852.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3dlaXhpbl80NTAwNjM3Nw==,size_16,color_FFFFFF,t_70)
